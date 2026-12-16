@@ -1,4 +1,13 @@
-# agent-vault-skill (`agent-vault-shared`)
+# agent-vault-skill (`agent-vault-shared`) — 已归档 / Archived
+
+> **注意：本仓库已于 2026-12-16 归档并迁移至统一公开仓库 [`paramitane/agent-skills`](https://github.com/paramitane/agent-skills)。**
+>
+> 请使用新仓库中的 [`skills/agent-vault-shared`](https://github.com/paramitane/agent-skills/tree/main/skills/agent-vault-shared)：
+> ```bash
+> npx skills add paramitane/agent-skills --skill agent-vault-shared
+> ```
+
+---
 
 通用的 `agent-vault` Skill 规范仓库，供各类 AI Agent / Bot 统一学习如何安全地安装 CLI、探测权限、按需取用凭证与申请缺省权限。
 
